@@ -1,51 +1,232 @@
-<!-- ALTERAÇÕES PRINCIPAIS: preços + links -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca Sáfica — Assine Agora</title>
 
-<!-- HERO CTA -->
-<div class="cta-wrap">
-  <a href="https://pay.kiwify.com.br/x2aTbks" class="btn-primary">Quero assinar agora</a>
-  <p class="price-tag">
-    apenas <strong>R$ 10,99</strong> para as 10 primeiras · depois <strong>R$ 18,99/mês</strong>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --pink: #C2556A;
+  --pink-light: #F0C4CC;
+  --pink-dark: #7A2236;
+  --cream: #FAF6F1;
+  --cream-dark: #EFE7DC;
+  --ink: #1A1018;
+  --ink-muted: #5C4A54;
+  --gold: #B8965A;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 5rem 1.5rem;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 9vw, 6rem);
+}
+
+.hero h1 em { color: var(--pink); }
+
+.hero-sub {
+  font-style: italic;
+  margin: 1rem 0;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--pink);
+  color: #fff;
+  padding: 1rem 2.5rem;
+  border-radius: 100px;
+  text-decoration: none;
+  margin-top: 1rem;
+}
+
+.price-tag {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.price-tag strong { color: var(--pink); }
+
+/* SECTION */
+section {
+  padding: 4rem 1.5rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1rem;
+}
+
+h2 em { color: var(--pink); }
+
+/* FEATURES */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+/* PRICING */
+.pricing-card {
+  background: #fff;
+  border: 1px solid var(--pink-light);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.price-big {
+  font-size: 3rem;
+  margin: 1rem 0;
+}
+
+.pricing-list {
+  list-style: none;
+  text-align: left;
+  margin: 1.5rem 0;
+}
+
+.pricing-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* FINAL CTA */
+.final-cta {
+  background: var(--ink);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1.5rem;
+}
+
+.final-cta h2 em { color: var(--pink-light); }
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div>
+    <h1>Biblioteca<br><em>Sáfica</em></h1>
+    <p class="hero-sub">Histórias que te veem. Que te entendem. Que te desejam.</p>
+
+    <a href="https://pay.kiwify.com.br/x2aTbks" class="btn-primary">
+      Quero assinar agora
+    </a>
+
+    <p class="price-tag">
+      <strong>R$ 10,99</strong> para as 10 primeiras · depois <strong>R$ 18,99/mês</strong>
+    </p>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section>
+  <h2>Você já cansou de<br><em>se imaginar</em> na história</h2>
+  <p>
+    Ficção sáfica de qualidade ainda é rara. Aqui você encontra histórias feitas para você.
   </p>
-</div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <h2>Tudo que você<br><em>merecia</em> encontrar</h2>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <h3>📖 Acervo completo</h3>
+      <p>Acesso a todos os livros.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>🌙 Todos os tons</h3>
+      <p>Romance, drama, erotismo e fantasia.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>✦ Novo todo mês</h3>
+      <p>Um lançamento exclusivo mensal.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>🔒 Acesso imediato</h3>
+      <p>Leia em qualquer dispositivo.</p>
+    </div>
+  </div>
+</section>
 
 <!-- PRICING -->
-<section id="assinar" style="text-align:center;">
-  <p class="section-label">Preço</p>
+<section id="assinar">
   <h2>Comece com<br><em>vantagem</em></h2>
 
   <div class="pricing-card">
-    <span class="pricing-badge">10 vagas com preço especial</span>
+    <div class="price-big">R$ 10,99</div>
 
-    <div class="price-big">R$ 10<span>,99</span></div>
-    <p class="price-period">
-      para as 10 primeiras pessoas · depois R$ 18,99/mês
+    <p>
+      para as 10 primeiras pessoas<br>
+      depois R$ 18,99/mês
     </p>
 
     <ul class="pricing-list">
-      <li>Acesso imediato a todos os livros publicados</li>
-      <li>Novo lançamento exclusivo todo mês</li>
-      <li>Leitura em qualquer dispositivo</li>
-      <li>Cancele quando quiser, sem burocracia</li>
-      <li>Preço especial garantido para quem entrar agora</li>
+      <li>Acesso completo</li>
+      <li>Novo livro todo mês</li>
+      <li>Cancele quando quiser</li>
+      <li>Preço especial garantido</li>
     </ul>
 
-    <a href="https://pay.kiwify.com.br/x2aTbks" class="btn-primary" style="display:block; text-align:center;">
+    <a href="https://pay.kiwify.com.br/x2aTbks" class="btn-primary">
       Garantir por R$ 10,99
     </a>
-
-    <p class="guarantee">
-      Depois das 10 vagas, o valor será R$ 18,99/mês
-    </p>
   </div>
 </section>
 
 <!-- FINAL CTA -->
 <div class="final-cta">
-  <h2>Sua história<br>começa <em>agora</em></h2>
-  <p>
-    Garanta uma das 10 vagas com valor reduzido antes que o preço suba.
-  </p>
+  <h2>Sua história começa <em>agora</em></h2>
+  <p>Garanta uma das 10 vagas antes que o preço suba.</p>
+
   <a href="https://pay.kiwify.com.br/x2aTbks" class="btn-primary">
-    Quero minha biblioteca sáfica
+    Quero minha biblioteca
   </a>
 </div>
+
+<footer>
+  Biblioteca Sáfica · +18
+</footer>
+
+</body>
+</html>
